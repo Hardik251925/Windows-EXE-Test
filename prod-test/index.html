@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zapper 360 - Windows</title>
+<style>
+  body { margin:0; font-family: Segoe UI, Arial, sans-serif; background:#f3f5fa; color:#1a1a1a; }
+  .card { max-width:460px; margin:60px auto; background:#fff; border-radius:16px; padding:32px; box-shadow:0 6px 24px rgba(0,0,0,.12); text-align:center; }
+  h1 { color:#1F2A44; margin:0 0 8px; font-size:26px; }
+  p { color:#555; font-size:14px; line-height:1.5; }
+  a.btn { display:inline-block; margin-top:18px; background:#1F2A44; color:#fff; text-decoration:none; padding:14px 28px; border-radius:10px; font-weight:600; }
+  ol { text-align:left; font-size:14px; color:#333; margin-top:24px; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>Zapper 360 for Windows</h1>
+    <p>Your download starts automatically. If it does not, click the button below.</p>
+    <a class="btn" id="dl" href="Zapper360MDM-AutoInstall.cmd" download>Download &amp; Install</a>
+    <ol>
+      <li>Open the downloaded file (Zapper360MDM-AutoInstall.cmd).</li>
+      <li>If Windows shows a security warning, click <b>Run</b> (or <b>More info</b> &gt; <b>Run anyway</b>).</li>
+      <li>Click <b>Yes</b> on the Windows prompt.</li>
+      <li>Zapper 360 installs and opens automatically.</li>
+    </ol>
+  </div>
+<script>
+  // Start the download as soon as the page opens (the button stays as a fallback).
+  window.addEventListener('load', function () {
+    setTimeout(function () { document.getElementById('dl').click(); }, 600);
+  });
+</script>
+</body>
+</html>
